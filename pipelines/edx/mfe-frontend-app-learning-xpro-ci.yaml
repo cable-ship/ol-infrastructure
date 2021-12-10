@@ -46,10 +46,10 @@ jobs:
         LMS_BASE_URL: https://courses-ci.xpro.mit.edu
         LOGIN_URL: https://courses-ci.xpro.mit.edu/login
         LOGOUT_URL: https://courses-ci.xpro.mit.edu/logout
-        LOGO_URL: https://raw.githubusercontent.com/mitodl/mitxonline-theme/master/lms/static/images/logo.png
-        LOGO_TRADEMARK_URL: https://raw.githubusercontent.com/mitodl/mitxonline-theme/master/lms/static/images/logo.png
-        LOGO_WHITE_URL: https://raw.githubusercontent.com/mitodl/mitxonline-theme/master/lms/static/images/logo.png
-        FAVICON_URL: https://raw.githubusercontent.com/mitodl/mitxonline-theme/master/lms/static/images/favicon.ico
+        LOGO_URL: https://raw.githubusercontent.com/mitodl/mitxpro-theme/master/lms/static/images/logo.png
+        LOGO_TRADEMARK_URL: https://raw.githubusercontent.com/mitodl/mitxpro-theme/master/lms/static/images/logo.png
+        LOGO_WHITE_URL: https://raw.githubusercontent.com/mitodl/mitxpro-theme/master/lms/static/images/logo.png
+        FAVICON_URL: https://raw.githubusercontent.com/mitodl/mitxpro-theme/master/lms/static/images/favicon.ico
         MARKETING_SITE_BASE_URL: https://ci.xpro.mit.edu
         ORDER_HISTORY_URL:
         PUBLIC_PATH: /learn/
